@@ -1,0 +1,23 @@
+[
+  {
+    "id": "642d30ce-92ff-459a-a9a9-17370d2fdad9",
+    "name": "Ganesh Kusalkar",
+    "email": "realganu@outlook.com",
+    "passwordHash": "$2b$10$O7YB4kflrnHOxsI/ENsb3.zpR5zYjYVSseaY/7Ga7dxnnkxxclvQa",
+    "createdAt": "2026-05-02T14:47:38.878Z"
+  },
+  {
+    "id": "03856e8f-3816-4ba0-8464-f85b018198e0",
+    "name": "Bill Gates",
+    "email": "bill@microsoft.com",
+    "passwordHash": "$2b$10$vNbBEnQz93FqffN3O9CS7O4x3ABg4a4dHDu8zbXr9l/ihbh.4f/XG",
+    "createdAt": "2026-05-05T05:01:21.414Z"
+  },
+  {
+    "id": "190a1383-b8d0-4b58-9c7f-6fec1e1a5364",
+    "name": "Test User",
+    "email": "testuser123@gmail.com",
+    "passwordHash": "$2b$10$.xFyuJ6MwFgRNyq6kNXst.7cd4SAL9Dxthd5JG4iJn.gHUUuoqwOK",
+    "createdAt": "2026-05-05T05:21:33.501Z"
+  }
+]

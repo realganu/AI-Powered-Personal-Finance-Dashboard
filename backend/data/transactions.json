@@ -1,0 +1,24 @@
+[
+  {
+    "id": "437457f3-349b-4b74-9391-8eaf5c13aa71",
+    "userId": "03856e8f-3816-4ba0-8464-f85b018198e0",
+    "type": "income",
+    "amount": 3,
+    "category": "Education",
+    "description": "Bill Gates supports funds for children's future education.",
+    "date": "2017-06-15",
+    "createdAt": "2026-05-05T05:09:01.110Z",
+    "updatedAt": "2026-05-05T05:11:48.920Z"
+  },
+  {
+    "id": "0a928d53-c135-45d2-989f-975608bdf9e2",
+    "userId": "190a1383-b8d0-4b58-9c7f-6fec1e1a5364",
+    "type": "expense",
+    "amount": 45.25,
+    "category": "Food",
+    "description": "Groceries at Walmart",
+    "date": "2026-05-05",
+    "createdAt": "2026-05-05T05:22:46.350Z",
+    "updatedAt": "2026-05-05T05:22:46.350Z"
+  }
+]
